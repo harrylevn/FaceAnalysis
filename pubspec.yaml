@@ -1,0 +1,47 @@
+name: flutter_app
+description: A Flutter application following Clean Architecture with Bloc/Cubit.
+version: 1.0.0+1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.4
+  equatable: ^2.0.5
+
+  # Dependency injection
+  get_it: ^7.7.0
+  injectable: ^2.4.4
+
+  # Functional programming
+  dartz: ^0.10.1
+
+  # HTTP client
+  dio: ^5.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting
+  flutter_lints: ^4.0.0
+
+  # Code generation
+  injectable_generator: ^2.6.2
+  build_runner: ^2.4.13
+
+  # Testing
+  mocktail: ^1.0.4
+  bloc_test: ^9.1.7
+
+  # Bloc lint rules (required for bloc: section in analysis_options.yaml)
+  bloc_lint: ^0.3.7
+
+flutter:
+  uses-material-design: true

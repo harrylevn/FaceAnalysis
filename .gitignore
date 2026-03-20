@@ -1,0 +1,72 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.metadata
+
+# pubspec.lock — commit for apps, ignore for packages
+# Commit cho apps, bỏ qua cho packages/libraries
+# pubspec.lock
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Generated files — do not commit generated code
+# Không commit code được tự động tạo
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+*.config.dart
+
+# OS-specific / Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Secrets & credentials — NEVER commit these
+# KHÔNG BAO GIỜ commit những file này
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+
+# Coverage reports / Báo cáo test coverage
+coverage/
+*.lcov
+
+# Android build artifacts
+android/.gradle/
+android/local.properties
+android/app/debug
+android/app/profile
+android/app/release
+
+# iOS build artifacts
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+ios/Flutter/app.zip
+ios/Flutter/flutter_assets/
+ios/Flutter/flutter_export_environment.sh
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS build artifacts
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/Flutter-Debug.xcconfig
+macos/Flutter/Flutter-Release.xcconfig
+
+# Web build artifacts
+web/flutter_service_worker.js
+web/flutter.js
+web/main.dart.js
